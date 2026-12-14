@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Vite
+.vite/
+frontend/.vite/
+
+# Build output
+dist/
+frontend/dist/
+
+# Environment files
+.env
+frontend/.env
+
+# IDE
+.vscode/
+
+# Python databases
+*.db.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+**/.env
+node_modules/
+dist/
+*.db
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+**/.env
+node_modules/
+dist/
+*.db
