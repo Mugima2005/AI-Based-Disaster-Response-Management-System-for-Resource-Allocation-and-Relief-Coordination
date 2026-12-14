@@ -48,3 +48,6 @@ __pycache__/
 node_modules/
 dist/
 *.db
+
+datasets/population_clean.npy
+datasets/shapefiles/ne_10m_admin_1_states_provinces.shp
